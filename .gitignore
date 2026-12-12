@@ -1,0 +1,46 @@
+
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets and databases
+*.db
+*.sqlite
+*.sqlite3
+.streamlit/secrets.toml
+nexus_vector_db/
+
+# Generated model artifacts
+models/
+checkpoints/
+outputs/
+results/
+v8_finetuning/models/
+v8_finetuning/results/
+
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.pytest_cache/
+.mypy_cache/
+
+# Temporary files
+~$*
+# Cancelled Fine-tuning experiments
+v8_finetuning/
+data/

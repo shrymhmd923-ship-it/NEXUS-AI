@@ -1,0 +1,5 @@
+NEXUS AI is a personal AI assistant.
+
+It uses Python, LangChain, and Ollama.
+
+Its goal is to understand documents and answer questions using their content.
