@@ -1,16 +1,16 @@
 # NEXUS AI — Intelligent Personal AI Assistant
 
-<p align="center">
-  <strong>A modular AI assistant powered by LLMs, Retrieval-Augmented Generation, persistent memory, tool calling, and multi-agent orchestration.</strong>
-</p>
+\<p align="center">
+&#x20; \<strong>A modular AI assistant powered by LLMs, Retrieval-Augmented Generation, persistent memory, tool calling, and multi-agent orchestration.\</strong>
+\</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.13-blue?logo=python" />
-  <img src="https://img.shields.io/badge/FastAPI-7.1.0-009688?logo=fastapi" />
-  <img src="https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker" />
-  <img src="https://img.shields.io/badge/LLM-Ollama-black" />
-  <img src="https://img.shields.io/badge/Status-Active-success" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Python-3.13-blue?logo=python](https://img.shields.io/badge/Python-3.13-blue?logo=python)" />
+&#x20; \<img src="[https://img.shields.io/badge/FastAPI-7.1.0-009688?logo=fastapi](https://img.shields.io/badge/FastAPI-7.1.0-009688?logo=fastapi)" />
+&#x20; \<img src="[https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker)" />
+&#x20; \<img src="[https://img.shields.io/badge/LLM-Ollama-black](https://img.shields.io/badge/LLM-Ollama-black)" />
+&#x20; \<img src="[https://img.shields.io/badge/Status-Active-success](https://img.shields.io/badge/Status-Active-success)" />
+\</p>
 
 ---
 
@@ -60,18 +60,18 @@ flowchart TD
 
 ## Technology Stack
 
-| Category | Technologies |
-|---|---|
-| Language | Python |
-| User Interface | Streamlit |
-| LLM Runtime | Ollama |
-| LLM Framework | LangChain |
-| API | FastAPI, Pydantic |
-| RAG | Embeddings, ChromaDB |
-| Memory | SQLite |
-| Agents | Custom Agent Architecture |
-| Deployment | Docker, Docker Compose |
-| Testing | Pytest |
+| Category       | Technologies              |
+| -------------- | ------------------------- |
+| Language       | Python                    |
+| User Interface | Streamlit                 |
+| LLM Runtime    | Ollama                    |
+| LLM Framework  | LangChain                 |
+| API            | FastAPI, Pydantic         |
+| RAG            | Embeddings, ChromaDB      |
+| Memory         | SQLite                    |
+| Agents         | Custom Agent Architecture |
+| Deployment     | Docker, Docker Compose    |
+| Testing        | Pytest                    |
 
 ## Project Structure
 
@@ -123,13 +123,13 @@ NEXUS-AI/
 
 The FastAPI backend exposes the following endpoints:
 
-| Method | Endpoint | Description | Authentication |
-|---|---|---|---|
-| GET | `/` | API information | Not required |
-| GET | `/health` | Health check | Not required |
-| POST | `/api/v1/chat` | Conversational AI | API Key |
-| POST | `/api/v1/agent/advanced` | Advanced planning agent | API Key |
-| POST | `/api/v1/agent/multi` | Multi-agent execution | API Key |
+| Method | Endpoint                 | Description             | Authentication |
+| ------ | ------------------------ | ----------------------- | -------------- |
+| GET    | `/`                      | API information         | Not required   |
+| GET    | `/health`                | Health check            | Not required   |
+| POST   | `/api/v1/chat`           | Conversational AI       | API Key        |
+| POST   | `/api/v1/agent/advanced` | Advanced planning agent | API Key        |
+| POST   | `/api/v1/agent/multi`    | Multi-agent execution   | API Key        |
 
 Interactive API documentation:
 
@@ -247,8 +247,8 @@ pytest
 - [x] Multi-agent orchestration (V6)
 - [x] FastAPI production interface (V7.1)
 - [x] Docker containerization
-- [ ] Expanded integration and end-to-end testing
-- [ ] Improved documentation and visual demonstrations
+- [x] Expanded integration and end-to-end testing
+- [x] Improved documentation and visual demonstrations
 
 ## Security Notes
 
@@ -273,6 +273,4 @@ GitHub: [@shrymhmd923-ship-it](https://github.com/shrymhmd923-ship-it)
 
 ---
 
-<p align="center">
-  <strong>Building intelligent systems, one layer at a time.</strong>
-</p>
+\<p align="center">   \<strong>Building intelligent systems, one layer at a time.\</strong> \</p>
